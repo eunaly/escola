@@ -1,0 +1,45 @@
+@charset "UTF-8";
+
+body {
+   background-color: rgb(255, 255, 255);
+}
+
+h1 {
+    font-family: fantasy;
+    text-shadow: 2px 4px 6px purple;
+    text-decoration: blueviolet;
+   -webkit-text-stroke: 1px rgb(255, 255, 255);
+    }
+
+img
+{
+    width: 10%;
+    height: 5%;
+}
+
+p
+{
+    font-weight: 200;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+ul {
+  list-style: none;  /* tira as bolinhas da lista */
+  padding: 0;
+}
+
+li {
+  display: flex;        /* coloca imagem e texto lado a lado */
+  align-items: center;  /* centraliza verticalmente */
+  margin-bottom: 10px;  /* espaço entre cada item */
+}
+
+li img {
+  width: 60px;   /* tamanho da imagem */
+  height: auto;  /* mantém a proporção */
+  margin-right: 10px; /* espaço entre imagem e texto */
+  border-radius: 8px; /* opcional: deixa cantos arredondados */
+}
+
+
+/* body{ text-align: center;} */

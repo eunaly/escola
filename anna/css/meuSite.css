@@ -1,0 +1,137 @@
+@charset "UTF-8";
+
+
+body{ background-color: rgb(0, 43, 91);
+color: rgb(255, 230, 102);
+
+}
+
+h2  { color: rgb(250, 246, 164);
+     font-size: 400%; 
+     margin: 10px;
+     font-family: Georgia, 'Times New Roman', Times, serif;
+     text-shadow: 7px 6px 35px gold;
+    -webkit-text-stroke: 1px rgb(7, 30, 79);}
+
+h1  { color: gold;
+    text-shadow: 2px 4px 6px rgb(0, 81, 255); 
+    text-align: center; 
+    font-size: 600%; 
+    font-family: Georgia, 'Times New Roman', Times, serif;}
+
+
+
+p   { font-size: 200%;
+        text-align: justify;
+margin-left: 20%; margin-right: 20%;}
+
+ul  {font-size: 100%; }
+
+ol{font-size: 100%;
+ list-style-type: none; 
+  padding-left: 0;
+}
+li{font-size: 200%;
+margin-top: 2%; text-align: justify;
+margin-left: 20%; margin-right: 20%;}
+
+.primeiraimg { text-align: center;
+padding: 1%; }
+
+.sets  {font-size: 100%;
+margin-top: 2%; text-align: justify;
+margin-left: 15%; margin-right:15%;}
+.psets{font-size: 100%;
+        text-align: justify;
+margin-left: 15%; margin-right: 15%;}
+
+.div1{ border: 1px solid rgb(255, 230, 102); 
+        border-radius: 10px;          
+        box-shadow: 2px 2px 20px rgb(0, 87, 184); 
+        padding: 15px;               
+        margin-bottom: 20px;
+         text-align: center;}
+
+.div2{ border: 1px solid rgb(255, 230, 102); 
+        border-radius: 10px;          
+        box-shadow: 2px 2px 20px rgb(0, 87, 184); 
+        padding: 15px;               
+        margin-bottom: 20px;
+         text-align: center;}
+
+.div3{ border: 1px solid rgb(255, 230, 102); 
+        border-radius: 10px;          
+        box-shadow: 2px 2px 20px rgb(0, 87, 184); 
+        padding: 15px;               
+        margin-bottom: 20px;
+ text-align: center;}
+
+.div4{ border: 1px solid rgb(255, 230, 102); 
+        border-radius: 10px;          
+        box-shadow: 2px 2px 20px rgb(0, 87, 184); 
+        padding: 15px;               
+        margin-bottom: 20px;
+ text-align: center;}
+
+
+        .menu{display: flex;
+             justify-content: space-between;
+             align-items: center; 
+             gap: 15px; 
+             background-image:linear-gradient( 180deg , rgb(0, 43, 91),rgb(0, 140, 255),rgb(255, 230, 102));
+             border-radius: 8px; } 
+        
+        .menu1{ font-family: Georgia, 'Times New Roman', Times, serif; 
+                text-decoration: none;
+                justify-content: space-between;
+                font-size: 150%; 
+        border: 1px solid rgb(255, 230, 102); 
+        border-radius: 10px;          
+        box-shadow: 2px 2px 20px rgb(0, 87, 184);
+        padding: 2%;               
+        margin-bottom: 2px;}
+
+        .menu1 a { color: gold;
+                  text-decoration: none;}
+
+        .menu2{ font-family: Georgia, 'Times New Roman', Times, serif;
+                text-decoration: none;
+                justify-content: space-between;
+                font-size: 150%; 
+        border: 1px solid rgb(255, 230, 102); 
+        border-radius: 10px;          
+        box-shadow: 2px 2px 20px rgb(0, 87, 184);
+        padding: 2%; }
+        .menu2 a {color: gold;
+                text-decoration: none;}
+
+        .menu3{font-family: Georgia, 'Times New Roman', Times, serif;
+                text-decoration: none;
+                justify-content: space-between;
+                font-size: 150%;
+        border: 1px solid rgb(255, 230, 102); 
+        border-radius: 10px;          
+        box-shadow: 2px 2px 20px rgb(0, 87, 184);
+        padding: 2%; }
+
+        .menu3 a{color: gold;
+                  text-decoration: none; }
+
+        .menu4{font-family: Georgia, 'Times New Roman', Times, serif;
+                text-decoration: none;
+                justify-content: space-between;
+                font-size: 150%;
+        border: 1px solid rgb(255, 230, 102); 
+        border-radius: 10px;          
+        box-shadow: 2px 2px 20px rgb(0, 87, 184);
+        padding: 2%;}
+
+
+        .menu4 a {color: gold;
+                  text-decoration: none;}
+
+
+
+              .rodapez{font-family: Arial, Helvetica, sans-serif;
+                       text-align: center; 
+                text-shadow: 7px 6px 35px rgb(193, 211, 232); text-decoration: underline;}

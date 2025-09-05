@@ -1,0 +1,35 @@
+    body {
+        font-size: 18px;
+        background-image: linear-gradient(rgb(193, 176, 235), rgb(129, 90, 226), rgb(47, 175, 218), rgb(193, 176, 235));
+
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+
+    h2 {
+        color: black;
+        font-size: 200px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-align: center;
+    }
+
+    p {
+
+        color: rgb(0, 0, 0);
+
+        font-size: 200%;
+        font-family: serif;
+    }
+
+    #Principal {
+        color: black;
+        -webkit-text-stroke: 01px rgb(39, 1, 255);
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+    .Primeiro {
+        color: rgb(0, 0, 0);
+    }
+
+    
+

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <form action="x.php" method="post" autocomplete="off">
+
+            <p>
+                <label for="Inome">Nome</label>
+                <input type="text" name="nome" id="inome" minlength="5" maxlength="50" size="50" required>
+            </p>
+            <p>
+                <label for="isobrenome">Sobrenome</label>
+                <input type="text" name="sobrenome" id="isobrenome" minlength="5" maxlength="20" size="50" required>
+            </p>
+            <p>
+                <label for="Iidade">Idade</label>
+                <input type="number" name="idade" id="Iidade" min="5" max="20" size="50" step="2">
+            </p>
+            <p>
+                <label for="imes">Mês</label>
+                <input type="month" name="mes" id="imes">
+            </p>
+            <p>
+                <label for="idata">Data</label>
+                <input type="date" name="data" id="idata">
+            </p>
+            <p>
+                <label for="ihora">Hora</label>
+                <input type="time" name="hora" id="ihora">
+            </p>
+
+            <p>Curso:
+               <label for="ihtml">HTML</label>
+               <input type="checkbox" name="html" id="ihtml">
+
+               <label for="iphp">PHP</label>
+               <input type="checkbox" name="php" id="iphp">
+
+               <label for="icsharp">C#</label>
+               <input type="checkbox" name="csharp" id="icharp">
+            </p>
+            <p>Sexo:
+                <label for="im">M</label>
+                <input type="radio" name="sexo" id="im">
+                 <label for="if">F</label>
+            <input type="radio" name="sexo" id="if">
+            </p>
+           
+        </form>
+
+
+
+
+</body>
+</html>

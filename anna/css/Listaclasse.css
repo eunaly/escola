@@ -1,0 +1,87 @@
+@charset "UTF-8";
+
+.TextoAzul {
+    color: rgb(0, 149, 255);
+    cursor: pointer;
+}
+
+.FundoCinza {
+    background-color: darkgray;
+}
+
+.Centralizado {
+    text-align: center;
+}
+
+.negrito {
+    font-weight: bold;
+}
+
+.italico {
+    font-style: italic;
+}
+
+.Tamanho {
+    font: 18px;
+}
+
+.serif {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.BordaSolida {
+    border: 1px solid black;
+}
+
+.CaixaSombra {
+    box-shadow: 2px 2px 10px yellow;
+    padding: 10px;
+    background-color: sandybrown;
+}
+
+.EspaçoInterno {
+    padding: 10px;
+}
+
+.Espaçoexterno {
+    margin: 15px;
+}
+
+.MAIUSCULAS {
+    text-transform: uppercase;
+}
+
+.Sublinhado {
+    text-decoration: underline;
+}
+
+.BordasArredondadas {
+    border: 7px solid yellowgreen;
+    border-radius: 10px;
+}
+
+.Invisivel {
+    visibility: hidden;
+}
+
+.Escondido {
+    display: none;
+}
+
+.LinkSsublinhado {
+    text-decoration: none;
+    color: inherit;
+}
+
+.LinkVermelho {
+    color: initial;
+    text-decoration: none;
+}
+
+.LinkVermelho:hover {
+    color: red;
+}
+
+#Cabeçalho {
+    color: navy;
+}

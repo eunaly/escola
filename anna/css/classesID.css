@@ -1,0 +1,82 @@
+@charset "UTF-8";
+
+body{ background-image:180deg linear-gradient(red, black, yellow);
+  background-attachment: fixed; }
+
+.principal{ text-align: center;}
+
+.TituloPrincipal{ color: rgb(0, 0, 139); 
+                  font-weight: bold;}
+
+.subtitulo{ color: rgb(106, 97, 97);}
+
+.paragrafo{ font-family: sans-serif;}
+
+.paragrafoDestaque{ background-color: rgb(179, 175, 175);}
+
+.palavraChave{ font-weight: bold;
+               color: rgb(9, 9, 199);}
+
+.conclusao{text-align: center;
+           font-size: 20px; }
+
+.bordaInferior{ border-bottom: 2px solid black; 
+                padding-bottom: 5px;  }
+
+.linkExterno {  color: rgb(45, 33, 175);       
+                text-decoration: none; }
+.linkExterno:hover { color: black;
+                      text-decoration: underline;}
+
+.caixa {border: 1px solid #d20000; 
+        border-radius: 10px;          
+        box-shadow: 2px 2px 20px rgb(30, 32, 155); 
+        padding: 15px;               
+        margin-bottom: 20px;  }
+
+.italico{ font-style: italic;}
+
+.maiusculas{ text-transform: uppercase;}
+
+.espacamento { margin-bottom: 10px; }
+
+.lista { list-style: none;
+         padding-left: 0; }
+.item-lista {
+  margin-left: 20px; }
+
+
+.sublinhadoo {text-decoration-line: underline;   
+              text-decoration-color: rgb(229, 255, 0);     
+              text-decoration-thickness: 2px; }
+
+.lista2 { list-style-type: none; 
+          padding: 0;            
+          margin: 0;}
+
+.item_lista { margin-left: 20px; }
+
+.imagemCircular { width: 150px;
+                      height: 150px; 
+                      border-radius: 50%;
+                      object-fit: cover; 
+                     border: 3px solid black;
+                     transition: transform 0.3s ease; }
+.imagemCircular:hover { transform: scale(1.1);}
+  
+#subtituloID { background-color: lightblue; 
+               padding: 5px; }
+               
+#segundoSubtitulo {  border-top: 2px solid blue; 
+                     padding-top: 5px;}
+
+#paragrafoFinal { color: lightgray; }
+
+#rodape { background-color: black; 
+          color: white;          
+          text-align: center;      
+          padding: 10px;
+        
+        position: fixed;        
+        left: 0;              
+        width: 100%;}
